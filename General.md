@@ -20,3 +20,6 @@ Start with a daily stand-up. (What did you do yesterday? What are you going to d
 
 ## The game
 ![the game](https://i.postimg.cc/FRv06Ht7/game.png)
+
+## Fail
+![fail](https://i.postimg.cc/D0XFbnZP/image.png)
