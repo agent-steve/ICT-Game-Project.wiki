@@ -13,4 +13,10 @@ Start with a daily stand-up. (What did you do yesterday? What are you going to d
 
 # Preview
 ## Start Menu
-![Imgur](https://imgur.com/5Q8CFsG)
+![start](https://i.postimg.cc/WzMCv3zC/start.png)
+
+## How to play
+![how to play](https://i.postimg.cc/g2BM1R4r/2021-01-07-15-37.png)
+
+## The game
+![the game](https://i.postimg.cc/FRv06Ht7/game.png)
