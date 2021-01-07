@@ -10,3 +10,7 @@ Start with a daily stand-up. (What did you do yesterday? What are you going to d
 ### Color
 `#00A5DC`
 `grey/dark`
+
+# Preview
+## Start Menu
+![Imgur](https://imgur.com/5Q8CFsG)
