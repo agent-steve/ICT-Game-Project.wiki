@@ -23,3 +23,6 @@ Start with a daily stand-up. (What did you do yesterday? What are you going to d
 
 ## Fail
 ![fail](https://i.postimg.cc/D0XFbnZP/image.png)
+
+## Lost
+![lost](https://i.postimg.cc/3Jgn2LTD/lose.png)
