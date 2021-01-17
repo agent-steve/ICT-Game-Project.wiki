@@ -27,7 +27,7 @@ Start with a daily stand-up. (What did you do yesterday? What are you going to d
 ![tunnel title](https://i.postimg.cc/bv3zrHJ7/tunneltitle.png)
 
 ## Fail
-![fail](https://i.postimg.cc/D0XFbnZP/image.png)
+![fail](https://i.postimg.cc/mD12n1LK/fail.png)
 
 ## Lost
 ![lost](https://i.postimg.cc/3Jgn2LTD/lose.png)
