@@ -13,7 +13,7 @@ Start with a daily stand-up. (What did you do yesterday? What are you going to d
 
 # Preview
 ## Start Menu
-![start](https://i.postimg.cc/WzMCv3zC/start.png)
+![start](https://i.postimg.cc/SKXSvYVC/start.png)
 
 ## How to play
 ![how to play](https://i.postimg.cc/g2BM1R4r/2021-01-07-15-37.png)
