@@ -23,6 +23,9 @@ Start with a daily stand-up. (What did you do yesterday? What are you going to d
 ## Starting scene
 ![starting scene](https://i.postimg.cc/76Gp4gTM/startingscene.png)
 
+## Pause
+![pause](https://i.postimg.cc/nLH3Tqkc/pause.png)
+
 ## Tunnel title
 ![tunnel title](https://i.postimg.cc/bv3zrHJ7/tunneltitle.png)
 
