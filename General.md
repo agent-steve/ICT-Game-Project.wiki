@@ -18,8 +18,8 @@ Start with a daily stand-up. (What did you do yesterday? What are you going to d
 ## How to play
 ![how to play](https://i.postimg.cc/k5xJCP3g/howtoplay.png)
 
-## The game
-![the game](https://i.postimg.cc/FRv06Ht7/game.png)
+## Starting scene
+![starting scene](https://i.postimg.cc/76Gp4gTM/startingscene.png)
 
 ## Fail
 ![fail](https://i.postimg.cc/D0XFbnZP/image.png)
