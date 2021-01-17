@@ -16,7 +16,7 @@ Start with a daily stand-up. (What did you do yesterday? What are you going to d
 ![start](https://i.postimg.cc/rmCvn865/start.png)
 
 ## How to play
-![how to play](https://i.postimg.cc/g2BM1R4r/2021-01-07-15-37.png)
+![how to play](https://i.postimg.cc/k5xJCP3g/howtoplay.png)
 
 ## The game
 ![the game](https://i.postimg.cc/FRv06Ht7/game.png)
