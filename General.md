@@ -1,10 +1,20 @@
-# Welcome to the ICT-Game-Project wiki!
-## Technology
-Object-oriented Typescript with HTML Canvas.
+# Welcome to Agent Steve’s wiki! 
 
-## Working hours - Schedule
-9 am - 3 pm with 1-hour break;
-Start with a daily stand-up. (What did you do yesterday? What are you going to do? What are your obstacles?)
+## The game 
+
+### Story and Gameplay
+You play a special agent named “Steve”. Your job is to choose the path that shows the non-sensitive data (data that you don't have to worry if others get to know). In every level of the dungeon you will have to choose the 1 right path out of the 4. If you choose a wrong path in the next level you need to show some dodging skills.
+
+### How to play
+You can play the game at this link: [Agent Steve](https://agent-steve.github.io/ICT-Game-Project/).
+If you want to run the game locally, simply need to clone the repository and open `index.html` in your browser.\
+The game is only playable on a computer and requires the up, down, left, and right arrow keys on your keyboard or WASD.
+
+We recommend playing on 16:9 screens. Here are some resolution known to be working:
+* 1920x1080
+* 1600x1200
+
+If your screen resolution differs from these above, you might encounter problems.
 
 ## Style
 ### Color
