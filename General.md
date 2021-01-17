@@ -10,6 +10,7 @@ Start with a daily stand-up. (What did you do yesterday? What are you going to d
 ### Color
 `#00A5DC`
 `grey/dark`
+`purple`
 
 # Maps
 ![maps](https://i.postimg.cc/KzVXd0q5/maps.png)
