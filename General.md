@@ -12,6 +12,7 @@ Start with a daily stand-up. (What did you do yesterday? What are you going to d
 `grey/dark`
 
 # Maps
+![maps](https://i.postimg.cc/KzVXd0q5/maps.png)
 
 # Gameplay
 ## Start Menu
