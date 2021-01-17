@@ -29,5 +29,8 @@ Start with a daily stand-up. (What did you do yesterday? What are you going to d
 ## Fail
 ![fail](https://i.postimg.cc/mD12n1LK/fail.png)
 
+## Zombie attack
+![zombie attack](https://i.postimg.cc/j2zfGFqV/zombieattack.png)
+
 ## Lost
 ![lost](https://i.postimg.cc/3Jgn2LTD/lose.png)
