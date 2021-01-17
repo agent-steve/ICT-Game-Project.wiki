@@ -34,3 +34,6 @@ Start with a daily stand-up. (What did you do yesterday? What are you going to d
 
 ## Lost
 ![lost](https://i.postimg.cc/3Jgn2LTD/lose.png)
+
+## Win
+![win](https://i.postimg.cc/63zJY9RF/win.png)
